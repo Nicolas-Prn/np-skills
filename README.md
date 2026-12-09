@@ -51,7 +51,7 @@ This symlinks the script into `~/.claude/hooks/` and merges its config into `~/.
 - `hooks/` — deterministic enforcement scripts + their setup script (see above)
 - `skills/engineering/` — TDD, code review, diagnosing bugs, domain modeling, codebase design, spec/ticket flows, and more
 - `skills/productivity/` — grilling, handoff, teaching, writing for agents, and more
-- `skills/personal/` — skills that are fully mine from the start (not derived from Pocock's set), e.g. commit/branch naming conventions, or `devbox` (how to work on code that lives on the remote dev container over `ssh devbox`)
+- `skills/personal/` — skills that are fully mine from the start (not derived from Pocock's set), e.g. commit/branch naming conventions, `devbox` (how to work on code that lives on the remote dev container over `ssh devbox`), or `python-speedup` (measured, result-preserving acceleration of slow Python: Numba, vectorisation, GPU)
 
 ## Credits
 

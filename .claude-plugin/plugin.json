@@ -1,6 +1,6 @@
 {
   "name": "np-skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Nicolas's personal Claude Code skills — started as a fork of Matt Pocock's agent skills, evolving toward a fully personal set with his own conventions (commit/branch naming, coding standards, etc.).",
   "author": {
     "name": "Nicolas",
@@ -45,6 +45,7 @@
     "./skills/productivity/wait-what",
     "./skills/productivity/writing-for-agents",
     "./skills/personal/commit-branch-naming",
-    "./skills/personal/devbox"
+    "./skills/personal/devbox",
+    "./skills/personal/python-speedup"
   ]
 }
