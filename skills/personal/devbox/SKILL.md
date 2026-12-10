@@ -9,6 +9,8 @@ devbox is Nicolas's remote coding machine. His repositories and toolchains are t
 
 **First, check where you run**: if `hostname` prints `devbox`, you are already inside it. Work locally as usual and skip the rest of this skill.
 
+**Sandboxed clients** (Claude Desktop / Cowork, or any client where `ssh devbox` fails because the name does not resolve or `ssh` is missing): use the `run` tool of the `devbox` MCP server instead. It is the same thing as `ssh devbox`: `run(command="cd ~/code/<repo> && git status")`, and for multi-line work `run(command="bash -s", stdin="<script>")` or `run(command="python3 -", stdin="<script>")`. Everything below applies, with `ssh devbox '<cmd>'` read as `run(command="<cmd>")`. If neither works, say so and stop.
+
 **Then read the machine's own guide** once per session: `ssh devbox 'cat /etc/devbox/README.md'`. It lists where repositories and data go, the available toolchains and how to start long jobs. It is the source of truth for anything specific to the machine.
 
 ## Driving it
